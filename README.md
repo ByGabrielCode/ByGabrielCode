@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="URL_DA_SUA_IMAGEM_AQUI" alt="Welcome to my profile" width="100%">
+  <img src="./flores.png" alt="Welcome to my profile" width="100%">
 </div>
 
-# 🌹 Olá, boas-vindas ao meu perfil! 
+<h1 align="center">🌹 Olá, boas-vindas ao meu perfil!</h1>
 
 <div align="center">
   <i>"Transformando linhas de código em novas jornadas."</i> ⚔️✨
@@ -11,33 +11,36 @@
 ---
 
 ### 🌹 Sobre mim
-* 🔭 Atualmente estou focado(a) em aprender e criar novos projetos de programação.
-* 🌱 Explorando o universo do desenvolvimento e da tecnologia.
-* ⚡ No meu tempo livre, gosto de codar, jogar e aprender coisas novas.
+- 🔭 Atualmente estou focado(a) em aprender e criar novos projetos de programação.
+- 🌱 Explorando o universo do desenvolvimento e da tecnologia.
+- ⚡ No meu tempo livre, gosto de codar, jogar e aprender coisas novas.
 
 ---
 
-### 🌹 Minhas Tecnologias & Ferramentas
-<div align="center">
-  <!-- Você pode trocar os ícones ou adicionar as tecnologias que usa -->
-  <img src="https://img.shields.io/badge/Linguagem-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+### 🛠️ Tecnologias e Ferramentas
+<div align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </div>
 
 ---
 
-### 🌹 Estatísticas do GitHub
+### 📊 Estatísticas
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_GITHUB&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_AQUI&show_icons=true&theme=rose_pine&include_all_commits=true&count_private=true"/>
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_AQUI&layout=compact&langs_count=6&theme=rose_pine"/>
 </div>
 
 ---
 
-<div align="center">
-  🌹 Obrigado por visitar meu perfil! Tenha um dia incrível! 🌹
+### 📫 Contato
+<div align="left">
+  <a href="LINK_DO_SEU_LINKEDIN" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:SEU_EMAIL_AQUI">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </div>
