@@ -1,29 +1,43 @@
-# Olá, eu sou o Gabriel 
+<div align="center">
+  <img src="URL_DA_SUA_IMAGEM_AQUI" alt="Welcome to my profile" width="100%">
+</div>
 
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/ByGabrielCode)
+# 🌹 Olá, boas-vindas ao meu perfil! 
 
----
-
-### [ Sobre mim ]
-- **> Status:** Focado em desenvolvimento de jogos e programação do zero.
-- **> Foco:** Atualmente estudando **C#** e **Unity** para dar vida aos meus primeiros projetos.
-- **> Time:** Colaborando e aprendendo a criar games em equipe.
-- **> Hobbies:** No meu tempo livre, maratonando *The Walking Dead* e jogando.
+<div align="center">
+  <i>"Transformando linhas de código em novas jornadas."</i> ⚔️✨
+</div>
 
 ---
 
-### [ Tecnologias e Ferramentas ]
-
-<p>
-  <img src="https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+### 🌹 Sobre mim
+* 🔭 Atualmente estou focado(a) em aprender e criar novos projetos de programação.
+* 🌱 Explorando o universo do desenvolvimento e da tecnologia.
+* ⚡ No meu tempo livre, gosto de codar, jogar e aprender coisas novas.
 
 ---
 
-### [ Estatísticas no GitHub ]
+### 🌹 Minhas Tecnologias & Ferramentas
+<div align="center">
+  <!-- Você pode trocar os ícones ou adicionar as tecnologias que usa -->
+  <img src="https://img.shields.io/badge/Linguagem-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</div>
 
-<p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=ByGabrielCode&show_icons=true&theme=radical&hide_border=true" />
-</p>
+---
+
+### 🌹 Estatísticas do GitHub
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_GITHUB&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
+
+---
+
+<div align="center">
+  🌹 Obrigado por visitar meu perfil! Tenha um dia incrível! 🌹
+</div>
