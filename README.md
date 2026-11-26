@@ -1,16 +1,29 @@
-## Hi there 👋
+# Olá, eu sou o Gabriel 👋
 
-<!--
-**ByGabrielCode/ByGabrielCode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/ByGabrielCode)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Sobre mim
+- 🎮 Focado em desenvolvimento de jogos e programação do zero.
+- 🌱 Atualmente estudando **C#** e **Unity** para dar vida aos meus primeiros projetos.
+- 🤝 Colaborando e aprendendo a criar games em equipe.
+- ⚡ No meu tempo livre, gosto de maratonar *The Walking Dead* e jogar.
+
+---
+
+### 💻 Tecnologias e Ferramentas
+
+<p>
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+---
+
+### 📊 Estatísticas no GitHub
+
+<p>
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=ByGabrielCode&show_icons=true&theme=radical&hide_border=true" />
+</p>
