@@ -19,5 +19,5 @@
 ### 📊 Estatísticas
 <div align="center">
   <img height="175em" src="https://github-readme-stats.vercel.app/api?username=ByGabrielCode&show_icons=true&theme=rose_pine&include_all_commits=true&count_private=true"/>
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_AQUI&layout=compact&langs_count=6&theme=rose_pine"/>
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ByGabrielCode&layout=compact&langs_count=6&theme=rose_pine"/>
 </div>
