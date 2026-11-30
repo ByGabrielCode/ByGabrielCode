@@ -1,4 +1,3 @@
-```html
 <img src="./assets/Images/flores.png" width="100%" height="400">
 
 <div align="center">
