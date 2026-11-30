@@ -1,4 +1,4 @@
-<img src="./assets/Images/flores.png" width="300" height="200">
+<img src="./assets/Images/flores.png" width="600" height="400">
 
 🌹 Olá, boas-vindas ao meu perfil!
 
